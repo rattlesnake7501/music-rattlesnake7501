@@ -202,3 +202,10 @@ width:500;
         height:40;
         width:80;
 }
+
+.lemon-regular {
+  font-family: "Lemon", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
